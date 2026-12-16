@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /open-library/
+
+Sitemap: https://meducation-ru.github.io/open-library/sitemap.xml
